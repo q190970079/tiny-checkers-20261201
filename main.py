@@ -13,7 +13,7 @@ NM=[F[B[s]]+str(A[s]+1) for s in range(32)]
 DR=[0,(0,1),range(4),0,0,(2,3),range(4)]
 VM=tuple(100+6*A[s]+(6 if A[s]==0 else 0)+(2 if 2<=B[s]<=5 else 0) for s in range(32))
 VK=tuple(146-abs(2*A[s]-7)//2-abs(2*B[s]-7)//2 for s in range(32))
-TT={};N=0;LIM=20000
+TT={};N=0;LIM=40000
 def cr(p,t):return p%4==1 and(t>=28 if p<3 else t<4)
 def ev(b):
  t=0
